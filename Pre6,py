@@ -1,0 +1,9 @@
+a='25'
+b='40'
+x=int(a)
+y=int(b)
+sum=x+y
+if(((sum%5) == 0 )and ((sum%3) == 0)):
+    print("div by 5 and 3 ")
+else:
+    print("not div")
